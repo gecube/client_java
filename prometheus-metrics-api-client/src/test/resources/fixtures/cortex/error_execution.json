@@ -1,0 +1,5 @@
+{
+  "status": "error",
+  "errorType": "execution",
+  "error": "found duplicate series for the match group {} on the right hand-side of the operation: [{__name__=\"up\", instance=\"mimir:9009\", job=\"mimir\", origin=\"promclient-stand\"}, {__name__=\"up\", instance=\"localhost:9090\", job=\"prometheus\", origin=\"promclient-stand\"}];many-to-many matching not allowed: matching labels must be unique on one side"
+}

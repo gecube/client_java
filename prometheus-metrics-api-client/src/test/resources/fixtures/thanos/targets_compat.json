@@ -1,0 +1,86 @@
+{
+  "status": "success",
+  "data": {
+    "activeTargets": [
+      {
+        "discoveredLabels": {
+          "__address__": "localhost:9090",
+          "__always_scrape_classic_histograms__": "false",
+          "__convert_classic_histograms_to_nhcb__": "false",
+          "__metrics_path__": "/metrics",
+          "__scheme__": "http",
+          "__scrape_interval__": "5s",
+          "__scrape_native_histograms__": "false",
+          "__scrape_timeout__": "5s",
+          "job": "prometheus",
+          "origin": "promclient-stand"
+        },
+        "labels": {
+          "instance": "localhost:9090",
+          "job": "prometheus",
+          "origin": "promclient-stand"
+        },
+        "scrapePool": "prometheus",
+        "scrapeUrl": "http://localhost:9090/metrics",
+        "globalUrl": "http://d9b548676cb2:9090/metrics",
+        "lastError": "",
+        "lastScrape": "2026-07-17T21:26:51.852680931Z",
+        "lastScrapeDuration": 0.004450918,
+        "health": "up"
+      },
+      {
+        "discoveredLabels": {
+          "__address__": "mimir:9009",
+          "__always_scrape_classic_histograms__": "false",
+          "__convert_classic_histograms_to_nhcb__": "false",
+          "__metrics_path__": "/metrics",
+          "__scheme__": "http",
+          "__scrape_interval__": "5s",
+          "__scrape_native_histograms__": "false",
+          "__scrape_timeout__": "5s",
+          "job": "mimir",
+          "origin": "promclient-stand"
+        },
+        "labels": {
+          "instance": "mimir:9009",
+          "job": "mimir",
+          "origin": "promclient-stand"
+        },
+        "scrapePool": "mimir",
+        "scrapeUrl": "http://mimir:9009/metrics",
+        "globalUrl": "http://mimir:9009/metrics",
+        "lastError": "",
+        "lastScrape": "2026-07-17T21:26:48.635341431Z",
+        "lastScrapeDuration": 0.01963245,
+        "health": "up"
+      },
+      {
+        "discoveredLabels": {
+          "__address__": "victoriametrics:8428",
+          "__always_scrape_classic_histograms__": "false",
+          "__convert_classic_histograms_to_nhcb__": "false",
+          "__metrics_path__": "/metrics",
+          "__scheme__": "http",
+          "__scrape_interval__": "5s",
+          "__scrape_native_histograms__": "false",
+          "__scrape_timeout__": "5s",
+          "job": "victoriametrics",
+          "origin": "promclient-stand"
+        },
+        "labels": {
+          "instance": "victoriametrics:8428",
+          "job": "victoriametrics",
+          "origin": "promclient-stand"
+        },
+        "scrapePool": "victoriametrics",
+        "scrapeUrl": "http://victoriametrics:8428/metrics",
+        "globalUrl": "http://victoriametrics:8428/metrics",
+        "lastError": "",
+        "lastScrape": "2026-07-17T21:26:49.608379167Z",
+        "lastScrapeDuration": 0.003817383,
+        "health": "up"
+      }
+    ],
+    "droppedTargets": []
+  }
+}

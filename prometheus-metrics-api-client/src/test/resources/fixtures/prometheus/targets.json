@@ -1,0 +1,81 @@
+{
+  "status": "success",
+  "data": {
+    "activeTargets": [
+      {
+        "discoveredLabels": {
+          "__address__": "mimir:9009",
+          "__always_scrape_classic_histograms__": "false",
+          "__convert_classic_histograms_to_nhcb__": "false",
+          "__metrics_path__": "/metrics",
+          "__scheme__": "http",
+          "__scrape_interval__": "5s",
+          "__scrape_native_histograms__": "false",
+          "__scrape_timeout__": "5s",
+          "job": "mimir"
+        },
+        "labels": { "instance": "mimir:9009", "job": "mimir" },
+        "scrapePool": "mimir",
+        "scrapeUrl": "http://mimir:9009/metrics",
+        "globalUrl": "http://mimir:9009/metrics",
+        "lastError": "",
+        "lastScrape": "2026-07-17T19:21:23.638939296Z",
+        "lastScrapeDuration": 0.021913276,
+        "health": "up",
+        "scrapeInterval": "5s",
+        "scrapeTimeout": "5s"
+      },
+      {
+        "discoveredLabels": {
+          "__address__": "localhost:9090",
+          "__always_scrape_classic_histograms__": "false",
+          "__convert_classic_histograms_to_nhcb__": "false",
+          "__metrics_path__": "/metrics",
+          "__scheme__": "http",
+          "__scrape_interval__": "5s",
+          "__scrape_native_histograms__": "false",
+          "__scrape_timeout__": "5s",
+          "job": "prometheus"
+        },
+        "labels": { "instance": "localhost:9090", "job": "prometheus" },
+        "scrapePool": "prometheus",
+        "scrapeUrl": "http://localhost:9090/metrics",
+        "globalUrl": "http://d9b548676cb2:9090/metrics",
+        "lastError": "",
+        "lastScrape": "2026-07-17T19:21:21.852122194Z",
+        "lastScrapeDuration": 0.011272221,
+        "health": "up",
+        "scrapeInterval": "5s",
+        "scrapeTimeout": "5s"
+      },
+      {
+        "discoveredLabels": {
+          "__address__": "victoriametrics:8428",
+          "__always_scrape_classic_histograms__": "false",
+          "__convert_classic_histograms_to_nhcb__": "false",
+          "__metrics_path__": "/metrics",
+          "__scheme__": "http",
+          "__scrape_interval__": "5s",
+          "__scrape_native_histograms__": "false",
+          "__scrape_timeout__": "5s",
+          "job": "victoriametrics"
+        },
+        "labels": {
+          "instance": "victoriametrics:8428",
+          "job": "victoriametrics"
+        },
+        "scrapePool": "victoriametrics",
+        "scrapeUrl": "http://victoriametrics:8428/metrics",
+        "globalUrl": "http://victoriametrics:8428/metrics",
+        "lastError": "",
+        "lastScrape": "2026-07-17T19:21:24.608328885Z",
+        "lastScrapeDuration": 0.005702923,
+        "health": "up",
+        "scrapeInterval": "5s",
+        "scrapeTimeout": "5s"
+      }
+    ],
+    "droppedTargets": [],
+    "droppedTargetCounts": { "mimir": 0, "prometheus": 0, "victoriametrics": 0 }
+  }
+}

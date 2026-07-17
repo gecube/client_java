@@ -1,0 +1,75 @@
+{
+  "status": "success",
+  "data": {
+    "headStats": {
+      "numSeries": 6995,
+      "numLabelPairs": 2351,
+      "chunkCount": 93631,
+      "minTime": 1784307844608,
+      "maxTime": 1784316084608
+    },
+    "seriesCountByMetricName": [
+      {
+        "name": "thanos_objstore_bucket_operation_duration_seconds_bucket",
+        "value": 630
+      },
+      {
+        "name": "thanos_objstore_bucket_operation_transferred_bytes_bucket",
+        "value": 306
+      },
+      { "name": "cortex_response_message_bytes_bucket", "value": 304 },
+      { "name": "cortex_request_message_bytes_bucket", "value": 304 },
+      { "name": "cortex_request_duration_seconds_bucket", "value": 300 },
+      { "name": "flag", "value": 275 },
+      {
+        "name": "prometheus_http_request_duration_seconds_bucket",
+        "value": 200
+      },
+      { "name": "prometheus_http_response_size_bytes_bucket", "value": 180 },
+      { "name": "cortex_kv_request_duration_seconds_bucket", "value": 156 },
+      {
+        "name": "cortex_frontend_query_range_duration_seconds_bucket",
+        "value": 120
+      }
+    ],
+    "labelValueCountByLabelName": [
+      { "name": "__name__", "value": 1144 },
+      { "name": "name", "value": 287 },
+      { "name": "le", "value": 197 },
+      { "name": "vmrange", "value": 88 },
+      { "name": "path", "value": 83 },
+      { "name": "type", "value": 76 },
+      { "name": "value", "value": 65 },
+      { "name": "handler", "value": 64 },
+      { "name": "reason", "value": 60 },
+      { "name": "location", "value": 24 }
+    ],
+    "memoryInBytesByLabelName": [
+      { "name": "__name__", "value": 361245 },
+      { "name": "instance", "value": 157816 },
+      { "name": "job", "value": 89080 },
+      { "name": "route", "value": 47678 },
+      { "name": "le", "value": 37750 },
+      { "name": "component", "value": 31443 },
+      { "name": "operation", "value": 27789 },
+      { "name": "method", "value": 19708 },
+      { "name": "handler", "value": 14243 },
+      { "name": "status_code", "value": 14075 }
+    ],
+    "seriesCountByLabelValuePair": [
+      { "name": "job=mimir", "value": 4475 },
+      { "name": "instance=mimir:9009", "value": 4475 },
+      { "name": "instance=victoriametrics:8428", "value": 1306 },
+      { "name": "job=victoriametrics", "value": 1306 },
+      { "name": "job=prometheus", "value": 1214 },
+      { "name": "instance=localhost:9090", "value": 1214 },
+      { "name": "method=GET", "value": 770 },
+      {
+        "name": "__name__=thanos_objstore_bucket_operation_duration_seconds_bucket",
+        "value": 630
+      },
+      { "name": "status_code=200", "value": 538 },
+      { "name": "method=gRPC", "value": 506 }
+    ]
+  }
+}

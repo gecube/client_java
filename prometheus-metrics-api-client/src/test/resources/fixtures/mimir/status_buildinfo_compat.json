@@ -1,0 +1,16 @@
+{
+  "status": "success",
+  "data": {
+    "application": "Grafana Mimir",
+    "version": "3.1.3",
+    "revision": "e8126091",
+    "branch": "HEAD",
+    "goVersion": "go1.26.5",
+    "features": {
+      "ruler_config_api": "true",
+      "alertmanager_config_api": "true",
+      "query_sharding": "false",
+      "federated_rules": "false"
+    }
+  }
+}

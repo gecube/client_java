@@ -1,0 +1,5 @@
+{
+  "status": "success",
+  "data": { "resultType": "vector", "result": [] },
+  "stats": { "seriesFetched": "0", "executionTimeMsec": 0 }
+}

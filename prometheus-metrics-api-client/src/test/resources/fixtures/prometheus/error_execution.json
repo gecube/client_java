@@ -1,0 +1,5 @@
+{
+  "status": "error",
+  "errorType": "execution",
+  "error": "found duplicate series for the match group {} on the right hand-side of the operation: [{__name__=\"up\", instance=\"localhost:9090\", job=\"prometheus\"}, {__name__=\"up\", instance=\"victoriametrics:8428\", job=\"victoriametrics\"}];many-to-many matching not allowed: matching labels must be unique on one side"
+}

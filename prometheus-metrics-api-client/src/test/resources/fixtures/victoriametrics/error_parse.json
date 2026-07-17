@@ -1,0 +1,5 @@
+{
+  "status": "error",
+  "errorType": "422",
+  "error": "error when executing query=\"up[\" for (time=1784308136067, step=300000): duration: unexpected token \"\"; want valid duration; unparsed data: \"\""
+}

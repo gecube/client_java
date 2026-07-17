@@ -1,0 +1,32 @@
+{
+  "status": "success",
+  "data": {
+    "resultType": "vector",
+    "result": [
+      {
+        "metric": {
+          "__name__": "up",
+          "instance": "victoriametrics:8428",
+          "job": "victoriametrics"
+        },
+        "value": [1784308165, "1"]
+      },
+      {
+        "metric": {
+          "__name__": "up",
+          "instance": "localhost:9090",
+          "job": "prometheus"
+        },
+        "value": [1784308165, "1"]
+      },
+      {
+        "metric": {
+          "__name__": "up",
+          "instance": "mimir:9009",
+          "job": "mimir"
+        },
+        "value": [1784308165, "1"]
+      }
+    ]
+  }
+}
