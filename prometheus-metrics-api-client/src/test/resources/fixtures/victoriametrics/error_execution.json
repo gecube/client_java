@@ -1,0 +1,5 @@
+{
+  "status": "error",
+  "errorType": "422",
+  "error": "error when executing query=\"up + on() up\" for (time=1784311488018, step=300000): cannot evaluate \"up + on() up\": duplicate time series on the left side of + on(): {instance=\"localhost:8428\", job=\"victoriametrics\"} and {instance=\"prometheus:9090\", job=\"prometheus\"}"
+}

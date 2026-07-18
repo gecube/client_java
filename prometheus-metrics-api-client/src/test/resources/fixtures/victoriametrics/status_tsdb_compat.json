@@ -1,0 +1,112 @@
+{
+  "status": "success",
+  "data": {
+    "totalSeries": 2580,
+    "totalLabelValuePairs": 11372,
+    "seriesCountByMetricName": [
+      {
+        "name": "flag",
+        "value": 275,
+        "requestsCount": 0,
+        "lastRequestTimestamp": 0
+      },
+      {
+        "name": "prometheus_http_request_duration_seconds_bucket",
+        "value": 210,
+        "requestsCount": 0,
+        "lastRequestTimestamp": 0
+      },
+      {
+        "name": "prometheus_http_response_size_bytes_bucket",
+        "value": 189,
+        "requestsCount": 0,
+        "lastRequestTimestamp": 0
+      },
+      {
+        "name": "vm_http_requests_total",
+        "value": 81,
+        "requestsCount": 0,
+        "lastRequestTimestamp": 0
+      },
+      {
+        "name": "prometheus_http_requests_total",
+        "value": 66,
+        "requestsCount": 63,
+        "lastRequestTimestamp": 1784308165
+      },
+      {
+        "name": "vm_http_request_errors_total",
+        "value": 48,
+        "requestsCount": 0,
+        "lastRequestTimestamp": 0
+      },
+      {
+        "name": "vm_promscrape_targets",
+        "value": 46,
+        "requestsCount": 0,
+        "lastRequestTimestamp": 0
+      },
+      {
+        "name": "go_gc_pauses_seconds_bucket",
+        "value": 39,
+        "requestsCount": 0,
+        "lastRequestTimestamp": 0
+      },
+      {
+        "name": "go_sched_latencies_seconds_bucket",
+        "value": 39,
+        "requestsCount": 0,
+        "lastRequestTimestamp": 0
+      },
+      {
+        "name": "vm_promscrape_push_data_duration_seconds_bucket",
+        "value": 35,
+        "requestsCount": 0,
+        "lastRequestTimestamp": 0
+      }
+    ],
+    "seriesCountByLabelName": [
+      { "name": "__name__", "value": 2580 },
+      { "name": "instance", "value": 2580 },
+      { "name": "job", "value": 2580 },
+      { "name": "le", "value": 692 },
+      { "name": "handler", "value": 549 },
+      { "name": "type", "value": 406 },
+      { "name": "name", "value": 316 },
+      { "name": "is_set", "value": 275 },
+      { "name": "value", "value": 240 },
+      { "name": "path", "value": 198 }
+    ],
+    "seriesCountByFocusLabelValue": [],
+    "seriesCountByLabelValuePair": [
+      { "name": "instance=localhost:8428", "value": 1311 },
+      { "name": "job=victoriametrics", "value": 1311 },
+      { "name": "instance=prometheus:9090", "value": 1269 },
+      { "name": "job=prometheus", "value": 1269 },
+      { "name": "__name__=flag", "value": 275 },
+      { "name": "is_set=false", "value": 274 },
+      {
+        "name": "__name__=prometheus_http_request_duration_seconds_bucket",
+        "value": 210
+      },
+      {
+        "name": "__name__=prometheus_http_response_size_bytes_bucket",
+        "value": 189
+      },
+      { "name": "__name__=vm_http_requests_total", "value": 81 },
+      { "name": "le=+Inf", "value": 72 }
+    ],
+    "labelValueCountByLabelName": [
+      { "name": "__name__", "value": 614 },
+      { "name": "name", "value": 280 },
+      { "name": "le", "value": 127 },
+      { "name": "vmrange", "value": 89 },
+      { "name": "path", "value": 83 },
+      { "name": "type", "value": 75 },
+      { "name": "value", "value": 65 },
+      { "name": "handler", "value": 63 },
+      { "name": "location", "value": 24 },
+      { "name": "reason", "value": 15 }
+    ]
+  }
+}

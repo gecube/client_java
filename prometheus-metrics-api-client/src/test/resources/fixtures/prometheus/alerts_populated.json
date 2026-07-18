@@ -1,0 +1,17 @@
+{
+  "status": "success",
+  "data": {
+    "alerts": [
+      {
+        "labels": { "alertname": "AlwaysFiring", "severity": "page" },
+        "annotations": {
+          "description": "This alert fires unconditionally for fixture capture.",
+          "summary": "Always firing test alert"
+        },
+        "state": "firing",
+        "activeAt": "2026-07-17T21:01:59.682445398Z",
+        "value": "1e+00"
+      }
+    ]
+  }
+}

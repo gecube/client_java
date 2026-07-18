@@ -1,0 +1,23 @@
+{
+  "status": "success",
+  "data": [
+    {
+      "__name__": "up",
+      "instance": "localhost:9090",
+      "job": "prometheus",
+      "origin": "promclient-stand"
+    },
+    {
+      "__name__": "up",
+      "instance": "mimir:9009",
+      "job": "mimir",
+      "origin": "promclient-stand"
+    },
+    {
+      "__name__": "up",
+      "instance": "victoriametrics:8428",
+      "job": "victoriametrics",
+      "origin": "promclient-stand"
+    }
+  ]
+}

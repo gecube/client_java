@@ -1,0 +1,110 @@
+{
+  "status": "success",
+  "data": {
+    "activity_tracker_failed": [
+      {
+        "type": "counter",
+        "help": "How many times has activity tracker failed to insert new activity.",
+        "unit": ""
+      }
+    ],
+    "activity_tracker_free_slots": [
+      {
+        "type": "gauge",
+        "help": "Number of free slots in activity file.",
+        "unit": ""
+      }
+    ],
+    "activity_tracker_unfinished_activities_loaded": [
+      {
+        "type": "gauge",
+        "help": "Number of unfinished activities loaded from the activity tracker file on startup.",
+        "unit": ""
+      }
+    ],
+    "cortex_block_upload_validations_in_progress": [
+      {
+        "type": "gauge",
+        "help": "Number of block upload validations currently running.",
+        "unit": ""
+      }
+    ],
+    "cortex_blocks_meta_cached_loads": [
+      {
+        "type": "unknown",
+        "help": "Block metadata loads served from in-memory cache",
+        "unit": ""
+      }
+    ],
+    "cortex_blocks_meta_disk_loads": [
+      {
+        "type": "unknown",
+        "help": "Block metadata loads served from local disk",
+        "unit": ""
+      }
+    ],
+    "cortex_blocks_meta_loads": [
+      {
+        "type": "counter",
+        "help": "Total number of block metadata load attempts",
+        "unit": ""
+      }
+    ],
+    "cortex_blocks_meta_sync_duration_seconds": [
+      {
+        "type": "histogram",
+        "help": "Duration of the blocks metadata synchronization in seconds",
+        "unit": ""
+      }
+    ],
+    "cortex_blocks_meta_sync_failures": [
+      {
+        "type": "counter",
+        "help": "Total blocks metadata synchronization failures",
+        "unit": ""
+      }
+    ],
+    "cortex_blocks_meta_syncs": [
+      {
+        "type": "counter",
+        "help": "Total blocks metadata synchronization attempts",
+        "unit": ""
+      }
+    ],
+    "cortex_bucket_index_estimated_compaction_jobs_errors": [
+      {
+        "type": "counter",
+        "help": "Total number of failed executions of compaction job estimation based on latest version of bucket index.",
+        "unit": ""
+      }
+    ],
+    "cortex_bucket_index_load_duration_seconds": [
+      {
+        "type": "histogram",
+        "help": "Duration of the a single bucket index loading operation in seconds.",
+        "unit": ""
+      }
+    ],
+    "cortex_bucket_index_load_failures": [
+      {
+        "type": "counter",
+        "help": "Total number of bucket index loading failures.",
+        "unit": ""
+      }
+    ],
+    "cortex_bucket_index_loaded": [
+      {
+        "type": "gauge",
+        "help": "Number of bucket indexes currently loaded in-memory.",
+        "unit": ""
+      }
+    ],
+    "cortex_bucket_index_loads": [
+      {
+        "type": "counter",
+        "help": "Total number of bucket index loading attempts.",
+        "unit": ""
+      }
+    ]
+  }
+}

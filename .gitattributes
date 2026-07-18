@@ -3,3 +3,6 @@ CHANGELOG.md linguist-generated
 **/src/main/generated/** linguist-generated
 docs/apidiffs/** linguist-generated
 docs/** linguist-documentation
+
+# Recorded backend-response fixtures: data, collapsed in diffs
+prometheus-metrics-api-client/src/test/resources/fixtures/** linguist-generated

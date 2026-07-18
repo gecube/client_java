@@ -1,0 +1,110 @@
+{
+  "status": "success",
+  "data": {
+    "activity_tracker_failed": [
+      {
+        "type": "counter",
+        "help": "How many times has activity tracker failed to insert new activity.",
+        "unit": ""
+      }
+    ],
+    "activity_tracker_free_slots": [
+      {
+        "type": "gauge",
+        "help": "Number of free slots in activity file.",
+        "unit": ""
+      }
+    ],
+    "activity_tracker_unfinished_activities_loaded": [
+      {
+        "type": "gauge",
+        "help": "Number of unfinished activities loaded from the activity tracker file on startup.",
+        "unit": ""
+      }
+    ],
+    "cortex_block_upload_validations_in_progress": [
+      {
+        "type": "gauge",
+        "help": "Number of block upload validations currently running.",
+        "unit": ""
+      }
+    ],
+    "cortex_blocks_meta_cached_loads": [
+      {
+        "type": "unknown",
+        "help": "Block metadata loads served from in-memory cache",
+        "unit": ""
+      }
+    ],
+    "cortex_blocks_meta_disk_loads": [
+      {
+        "type": "unknown",
+        "help": "Block metadata loads served from local disk",
+        "unit": ""
+      }
+    ],
+    "cortex_blocks_meta_loads": [
+      {
+        "type": "counter",
+        "help": "Total number of block metadata load attempts",
+        "unit": ""
+      }
+    ],
+    "cortex_blocks_meta_sync_duration_seconds": [
+      {
+        "type": "histogram",
+        "help": "Duration of the blocks metadata synchronization in seconds",
+        "unit": ""
+      }
+    ],
+    "cortex_blocks_meta_sync_failures": [
+      {
+        "type": "counter",
+        "help": "Total blocks metadata synchronization failures",
+        "unit": ""
+      }
+    ],
+    "cortex_blocks_meta_synced": [
+      {
+        "type": "gauge",
+        "help": "Reflects current state of synced blocks (over all tenants).",
+        "unit": ""
+      }
+    ],
+    "cortex_blocks_meta_syncs": [
+      {
+        "type": "counter",
+        "help": "Total blocks metadata synchronization attempts",
+        "unit": ""
+      }
+    ],
+    "cortex_bucket_blocks_count": [
+      {
+        "type": "gauge",
+        "help": "Total number of blocks in the bucket. Includes blocks marked for deletion, but not partial blocks.",
+        "unit": ""
+      }
+    ],
+    "cortex_bucket_blocks_marked_for_deletion_count": [
+      {
+        "type": "gauge",
+        "help": "Total number of blocks marked for deletion in the bucket.",
+        "unit": ""
+      }
+    ],
+    "cortex_bucket_blocks_partials_count": [
+      {
+        "type": "gauge",
+        "help": "Total number of partial blocks.",
+        "unit": ""
+      }
+    ],
+    "cortex_bucket_index_estimated_compaction_jobs": [
+      {
+        "type": "gauge",
+        "help": "Estimated number of compaction jobs based on latest version of bucket index.",
+        "unit": ""
+      }
+    ]
+  }
+}

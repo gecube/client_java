@@ -1,0 +1,18 @@
+{
+  "status": "success",
+  "data": [
+    {
+      "seriesLabels": {
+        "__name__": "request_duration_seconds_bucket",
+        "job": "api"
+      },
+      "exemplars": [
+        {
+          "labels": { "trace_id": "abc123" },
+          "value": "0.42",
+          "timestamp": 1784316000.123
+        }
+      ]
+    }
+  ]
+}

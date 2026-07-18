@@ -1,0 +1,5 @@
+# Fixtures are recorded backend API responses. JSON string values (error
+# messages, metric help texts, embedded configuration YAML) cannot be wrapped
+# without changing the recorded content. Formatting is enforced by biome.
+[*.json]
+max_line_length = off

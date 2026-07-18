@@ -1,0 +1,54 @@
+{
+  "status": "success",
+  "data": {
+    "groups": [
+      {
+        "name": "example",
+        "file": "/etc/prometheus/rules.yml",
+        "rules": [
+          {
+            "name": "job:up:sum",
+            "query": "sum by (job) (up)",
+            "labels": { "team": "infra" },
+            "health": "ok",
+            "evaluationTime": 0.000154702,
+            "lastEvaluation": "2026-07-17T21:02:13.682977767Z",
+            "type": "recording"
+          },
+          {
+            "state": "firing",
+            "name": "AlwaysFiring",
+            "query": "vector(1) \u003e 0",
+            "duration": 0,
+            "keepFiringFor": 0,
+            "labels": { "severity": "page" },
+            "annotations": {
+              "description": "This alert fires unconditionally for fixture capture.",
+              "summary": "Always firing test alert"
+            },
+            "alerts": [
+              {
+                "labels": { "alertname": "AlwaysFiring", "severity": "page" },
+                "annotations": {
+                  "description": "This alert fires unconditionally for fixture capture.",
+                  "summary": "Always firing test alert"
+                },
+                "state": "firing",
+                "activeAt": "2026-07-17T21:01:59.682445398Z",
+                "value": "1e+00"
+              }
+            ],
+            "health": "ok",
+            "evaluationTime": 0.000152077,
+            "lastEvaluation": "2026-07-17T21:02:13.683135803Z",
+            "type": "alerting"
+          }
+        ],
+        "interval": 2,
+        "limit": 0,
+        "evaluationTime": 0.000360237,
+        "lastEvaluation": "2026-07-17T21:02:13.682929185Z"
+      }
+    ]
+  }
+}

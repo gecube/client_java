@@ -1,0 +1,44 @@
+{
+  "status": "success",
+  "data": {
+    "activeTargets": [
+      {
+        "discoveredLabels": {
+          "__address__": "localhost:8428",
+          "__metrics_path__": "/metrics",
+          "__scheme__": "http",
+          "__scrape_interval__": "5s",
+          "__scrape_timeout__": "5s",
+          "job": "victoriametrics"
+        },
+        "labels": { "instance": "localhost:8428", "job": "victoriametrics" },
+        "scrapePool": "victoriametrics",
+        "scrapeUrl": "http://localhost:8428/metrics",
+        "lastError": "",
+        "lastScrape": "2026-07-17T21:26:51.399Z",
+        "lastScrapeDuration": 0.007,
+        "lastSamplesScraped": 1274,
+        "health": "up"
+      },
+      {
+        "discoveredLabels": {
+          "__address__": "prometheus:9090",
+          "__metrics_path__": "/metrics",
+          "__scheme__": "http",
+          "__scrape_interval__": "5s",
+          "__scrape_timeout__": "5s",
+          "job": "prometheus"
+        },
+        "labels": { "instance": "prometheus:9090", "job": "prometheus" },
+        "scrapePool": "prometheus",
+        "scrapeUrl": "http://prometheus:9090/metrics",
+        "lastError": "",
+        "lastScrape": "2026-07-17T21:26:48.874Z",
+        "lastScrapeDuration": 0.005,
+        "lastSamplesScraped": 842,
+        "health": "up"
+      }
+    ],
+    "droppedTargets": []
+  }
+}

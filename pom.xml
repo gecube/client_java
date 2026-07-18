@@ -57,6 +57,7 @@
     <module>prometheus-metrics-exporter-opentelemetry-shaded</module>
     <module>prometheus-metrics-exporter-opentelemetry-otel-agent-resources</module>
     <module>prometheus-metrics-exporter-pushgateway</module>
+    <module>prometheus-metrics-api-client</module>
     <module>prometheus-metrics-instrumentation-caffeine</module>
     <module>prometheus-metrics-instrumentation-jvm</module>
     <module>prometheus-metrics-instrumentation-dropwizard5</module>

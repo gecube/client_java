@@ -1,0 +1,18 @@
+{
+  "status": "success",
+  "data": {
+    "startTime": "2026-07-17T17:03:58.664756386Z",
+    "CWD": "/prometheus",
+    "hostname": "d9b548676cb2",
+    "serverTime": "2026-07-17T19:21:25.613076333Z",
+    "reloadConfigSuccess": true,
+    "lastConfigTime": "2026-07-17T17:03:58Z",
+    "corruptionCount": 0,
+    "goroutineCount": 47,
+    "GOMAXPROCS": 14,
+    "GOMEMLIMIT": 11340343296,
+    "GOGC": "75",
+    "GODEBUG": "",
+    "storageRetention": "15d"
+  }
+}

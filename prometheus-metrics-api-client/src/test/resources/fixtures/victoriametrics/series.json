@@ -1,0 +1,7 @@
+{
+  "status": "success",
+  "data": [
+    { "__name__": "up", "job": "prometheus", "instance": "prometheus:9090" },
+    { "__name__": "up", "job": "victoriametrics", "instance": "localhost:8428" }
+  ]
+}

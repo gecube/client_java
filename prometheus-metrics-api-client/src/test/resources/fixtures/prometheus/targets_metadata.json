@@ -1,0 +1,205 @@
+{
+  "status": "success",
+  "data": [
+    {
+      "target": {
+        "instance": "localhost:9090",
+        "job": "prometheus"
+      },
+      "metric": "go_gc_gogc_percent",
+      "type": "gauge",
+      "help": "Heap size target percentage configured by the user, otherwise 100. This value is set by the GOGC environment variable, and the runtime/debug.SetGCPercent function. Sourced from /gc/gogc:percent.",
+      "unit": ""
+    },
+    {
+      "target": {
+        "instance": "localhost:9090",
+        "job": "prometheus"
+      },
+      "metric": "prometheus_remote_storage_exemplars_pending",
+      "type": "gauge",
+      "help": "The number of exemplars pending in the queues shards to be sent to the remote storage.",
+      "unit": ""
+    },
+    {
+      "target": {
+        "instance": "localhost:9090",
+        "job": "prometheus"
+      },
+      "metric": "prometheus_sd_linode_failures_total",
+      "type": "counter",
+      "help": "Number of Linode service discovery refresh failures.",
+      "unit": ""
+    },
+    {
+      "target": {
+        "instance": "localhost:9090",
+        "job": "prometheus"
+      },
+      "metric": "go_sched_goroutines_not_in_go_goroutines",
+      "type": "gauge",
+      "help": "Approximate count of goroutines running or blocked in a system call or cgo call. Not guaranteed to add up to /sched/goroutines:goroutines with other goroutine metrics. Sourced from /sched/goroutines/not-in-go:goroutines.",
+      "unit": ""
+    },
+    {
+      "target": {
+        "instance": "localhost:9090",
+        "job": "prometheus"
+      },
+      "metric": "go_sched_pauses_stopping_gc_seconds",
+      "type": "histogram",
+      "help": "Distribution of individual GC-related stop-the-world stopping latencies. This is the time it takes from deciding to stop the world until all Ps are stopped. This is a subset of the total GC-related stop-the-world time (/sched/pauses/total/gc:seconds). During this time, some threads may be executing. Bucket counts increase monotonically. Sourced from /sched/pauses/stopping/gc:seconds.",
+      "unit": ""
+    },
+    {
+      "target": {
+        "instance": "localhost:9090",
+        "job": "prometheus"
+      },
+      "metric": "prometheus_engine_query_duration_seconds",
+      "type": "summary",
+      "help": "Query timings",
+      "unit": ""
+    },
+    {
+      "target": {
+        "instance": "localhost:9090",
+        "job": "prometheus"
+      },
+      "metric": "prometheus_rule_evaluation_duration_seconds",
+      "type": "summary",
+      "help": "The duration for a rule to execute.",
+      "unit": ""
+    },
+    {
+      "target": {
+        "instance": "localhost:9090",
+        "job": "prometheus"
+      },
+      "metric": "prometheus_tsdb_wal_truncations_total",
+      "type": "counter",
+      "help": "Total number of write log truncations attempted.",
+      "unit": ""
+    },
+    {
+      "target": {
+        "instance": "localhost:9090",
+        "job": "prometheus"
+      },
+      "metric": "go_memstats_heap_inuse_bytes",
+      "type": "gauge",
+      "help": "Number of heap bytes that are in use. Equals to /memory/classes/heap/objects:bytes + /memory/classes/heap/unused:bytes",
+      "unit": ""
+    },
+    {
+      "target": {
+        "instance": "localhost:9090",
+        "job": "prometheus"
+      },
+      "metric": "prometheus_remote_storage_metadata_total",
+      "type": "counter",
+      "help": "Total number of metadata entries sent to remote storage.",
+      "unit": ""
+    },
+    {
+      "target": {
+        "instance": "localhost:9090",
+        "job": "prometheus"
+      },
+      "metric": "prometheus_tsdb_head_max_time",
+      "type": "gauge",
+      "help": "Maximum timestamp of the head block. The unit is decided by the library consumer.",
+      "unit": ""
+    },
+    {
+      "target": {
+        "instance": "localhost:9090",
+        "job": "prometheus"
+      },
+      "metric": "net_conntrack_dialer_conn_closed_total",
+      "type": "counter",
+      "help": "Total number of connections closed which originated from the dialer of a given name.",
+      "unit": ""
+    },
+    {
+      "target": {
+        "instance": "localhost:9090",
+        "job": "prometheus"
+      },
+      "metric": "prometheus_engine_query_samples_read_total",
+      "type": "counter",
+      "help": "The total number of samples read by all queries (only new points per step for range-vector).",
+      "unit": ""
+    },
+    {
+      "target": {
+        "instance": "localhost:9090",
+        "job": "prometheus"
+      },
+      "metric": "prometheus_remote_storage_histograms_in_total",
+      "type": "counter",
+      "help": "HistogramSamples in to remote storage, compare to histograms out for queue managers. Deprecated, check prometheus_wal_watcher_records_read_total and prometheus_remote_storage_histograms_dropped_total",
+      "unit": ""
+    },
+    {
+      "target": {
+        "instance": "localhost:9090",
+        "job": "prometheus"
+      },
+      "metric": "prometheus_target_scrape_pool_exceeded_target_limit_total",
+      "type": "counter",
+      "help": "Total number of times scrape pools hit the target limit, during sync or config reload.",
+      "unit": ""
+    },
+    {
+      "target": {
+        "instance": "localhost:9090",
+        "job": "prometheus"
+      },
+      "metric": "prometheus_tsdb_compaction_populating_block",
+      "type": "gauge",
+      "help": "Set to 1 when a block is currently being written to the disk.",
+      "unit": ""
+    },
+    {
+      "target": {
+        "instance": "localhost:9090",
+        "job": "prometheus"
+      },
+      "metric": "go_sched_goroutines_goroutines",
+      "type": "gauge",
+      "help": "Count of live goroutines. Sourced from /sched/goroutines:goroutines.",
+      "unit": ""
+    },
+    {
+      "target": {
+        "instance": "localhost:9090",
+        "job": "prometheus"
+      },
+      "metric": "net_conntrack_dialer_conn_failed_total",
+      "type": "counter",
+      "help": "Total number of connections failed to dial by the dialer a given name.",
+      "unit": ""
+    },
+    {
+      "target": {
+        "instance": "localhost:9090",
+        "job": "prometheus"
+      },
+      "metric": "prometheus_remote_storage_exemplars_total",
+      "type": "counter",
+      "help": "Total number of exemplars sent to remote storage.",
+      "unit": ""
+    },
+    {
+      "target": {
+        "instance": "localhost:9090",
+        "job": "prometheus"
+      },
+      "metric": "prometheus_tsdb_head_max_time_seconds",
+      "type": "gauge",
+      "help": "Maximum timestamp of the head block.",
+      "unit": ""
+    }
+  ]
+}

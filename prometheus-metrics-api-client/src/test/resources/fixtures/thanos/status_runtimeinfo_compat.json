@@ -1,0 +1,11 @@
+{
+  "status": "success",
+  "data": {
+    "startTime": "2026-07-17T17:03:59.016568741Z",
+    "CWD": "/",
+    "goroutineCount": 21,
+    "GOMAXPROCS": 14,
+    "GOGC": "",
+    "GODEBUG": ""
+  }
+}

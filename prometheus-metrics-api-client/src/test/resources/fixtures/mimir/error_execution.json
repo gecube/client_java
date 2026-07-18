@@ -1,0 +1,5 @@
+{
+  "status": "error",
+  "errorType": "execution",
+  "error": "found duplicate series for the match group {} on the right side of the operation at timestamp 2026-07-17T18:05:18.067Z: {__name__=\"up\", instance=\"localhost:9090\", job=\"prometheus\", origin=\"promclient-stand\"} and {__name__=\"up\", instance=\"mimir:9009\", job=\"mimir\", origin=\"promclient-stand\"}"
+}
